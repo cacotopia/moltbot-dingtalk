@@ -1,0 +1,58 @@
+{
+  "name": "@cacotopia/moltbot-dingtalk",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Moltbot DingTalk channel plugin",
+  "license": "MIT",
+  "files": [
+    "index.ts",
+    "src",
+    "moltbot.plugin.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacotopia/moltbot-dingtalk.git"
+  },
+  "keywords": [
+    "moltbot",
+    "dingtalk",
+    "钉钉",
+    "chatbot",
+    "ai"
+  ],
+  "moltbot": {
+    "extensions": [
+      "./index.ts"
+    ],
+    "channel": {
+      "id": "dingtalk",
+      "label": "DingTalk",
+      "selectionLabel": "DingTalk (钉钉)",
+      "docsPath": "/channels/dingtalk",
+      "docsLabel": "dingtalk",
+      "blurb": "钉钉企业通讯.",
+      "aliases": [
+        "dt"
+      ],
+      "order": 80
+    },
+    "install": {
+      "npmSpec": "@moltbot/dingtalk",
+      "localPath": ".",
+      "defaultChoice": "npm"
+    }
+  },
+  "dependencies": {
+    "dingtalk-stream": "^1.0.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "moltbot": "latest",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "moltbot": ">=1.0.0"
+  }
+}
